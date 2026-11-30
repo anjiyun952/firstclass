@@ -8,6 +8,32 @@
 .brand-introduction-copy p+p{margin-top:24px}
 @media(max-width:960px){.brand-introduction{padding:0 24px 110px}.brand-introduction-copy{gap:32px;font-size:16px}}
 @media(max-width:767px){.brand-introduction{padding:0 16px 90px}.brand-introduction-image{border-radius:20px}.brand-introduction-copy{grid-template-columns:1fr;gap:20px;margin-top:28px;font-size:15px}.brand-introduction-copy p+p{margin-top:20px}}
+</style><style>
+.brand-news{box-sizing:border-box;width:min(100%,1440px);margin:0 auto;padding:0 32px 140px;color:var(--text-primary,#242424);font-family:"Pretendard Variable",Pretendard,sans-serif}
+.brand-news-toolbar{display:flex;justify-content:space-between;align-items:center;gap:20px;margin-bottom:24px}
+.brand-news-count{font-size:16px;color:var(--text-secondary,#777);margin:0}
+.brand-news-search{display:flex;gap:12px;align-items:center}
+.brand-news-select,.brand-news-field{display:flex;align-items:center;border:1px solid #d9d9d9;border-radius:14px;height:50px;box-sizing:border-box;background:#fff}
+.brand-news-select{position:relative;width:120px}
+.brand-news-select select{appearance:none;border:0;background:transparent;width:100%;height:100%;padding:0 38px 0 18px;font:inherit;cursor:pointer}
+.brand-news-select img{position:absolute;right:14px;width:16px;pointer-events:none}
+.brand-news-field{width:340px;overflow:hidden}
+.brand-news-field input{min-width:0;flex:1;border:0;background:transparent;padding:0 16px;height:100%;font:inherit}
+.brand-news-field button{border:0;background:transparent;width:50px;height:100%;display:grid;place-items:center;cursor:pointer}
+.brand-news-field button img{width:24px;height:24px;object-fit:contain}
+.brand-news-table{width:100%;border-collapse:collapse;table-layout:fixed;border-top:2px solid var(--text-primary,#242424);font-size:17px}
+.brand-news-table th,.brand-news-table td{padding:22px 16px;border-bottom:1px solid #e5e5e5;text-align:center;line-height:1.5}
+.brand-news-table th{font-weight:600;background:#fafafa}
+.brand-news-table th:first-child{width:10%}.brand-news-table th:nth-child(3){width:17%}.brand-news-table th:last-child{width:10%}
+.brand-news-table td:nth-child(2),.brand-news-table th:nth-child(2){text-align:left;word-break:keep-all;overflow-wrap:anywhere}
+.brand-news-table td:not(:nth-child(2)){color:var(--text-secondary,#777);font-size:16px}
+.brand-news-table tbody tr:hover{background:#f7f7f7}
+.brand-news-table tr[hidden]{display:none}
+.brand-news-pages{display:flex;justify-content:center;align-items:center;gap:12px;margin-top:48px}
+.brand-news-pages button,.brand-news-pages span{display:grid;place-items:center;width:38px;height:38px;border:0;border-radius:999px;background:transparent;font:inherit;font-size:18px}
+.brand-news-pages button:disabled{color:#bbb;cursor:default}
+.brand-news-pages span{background:var(--action-primary,#0098e8);color:#fff}
+@media(max-width:767px){.brand-news{padding:0 16px 90px}.brand-news-toolbar{flex-direction:column-reverse;align-items:stretch;gap:16px}.brand-news-search{gap:8px}.brand-news-select{width:90px;flex-shrink:0}.brand-news-field{width:auto;flex:1;min-width:0}.brand-news-table th:first-child,.brand-news-table th:last-child,.brand-news-table td:first-child:not([colspan]),.brand-news-table td:last-child:not([colspan]){display:none}.brand-news-table th:nth-child(3){width:28%}.brand-news-table th,.brand-news-table td{padding:16px 8px;font-size:14px}.brand-news-table td:not(:nth-child(2)){font-size:12px}}
 </style></head>
 <body><div id="wrap"><header class="site-header">
             <div class="header-inner">
@@ -103,7 +129,7 @@
  </article>
 <article class="history-event is-left " data-index="14" style="--anchor:96.6667%">
  <div class="history-copy"><span class="history-year">2026</span><h2>신규 파티카 출시</h2><span class="flour-particles" aria-hidden="true"></span></div>
- </article></div></div></section></div><section class="brand-content-panel" id="brand-panel-news" role="tabpanel" aria-labelledby="brand-tab-news" hidden><div class="brand-placeholder"><h2>도미노뉴스</h2><p>도미노뉴스 콘텐츠를 준비 중입니다.</p></div></section><section class="brand-content-panel" id="brand-panel-social" role="tabpanel" aria-labelledby="brand-tab-social" hidden><div class="brand-placeholder"><h2>사회공헌</h2><p>사회공헌 콘텐츠를 준비 중입니다.</p></div></section></main><footer class="site-footer footer--light" id="customer-service">
+ </article></div></div></section></div><section class="brand-content-panel" id="brand-panel-news" role="tabpanel" aria-labelledby="brand-tab-news" hidden><div class="brand-news"><div class="brand-news-toolbar"><p class="brand-news-count" aria-live="polite">총 492건</p><form class="brand-news-search" role="search"><label class="brand-news-select"><select aria-label="검색 기준"><option>제목</option></select><img src="images/arrow_chevron_down_button_icon.svg" alt=""></label><div class="brand-news-field"><input type="search" aria-label="제목 검색" placeholder="검색어를 입력하세요" autocomplete="off"><button type="submit" aria-label="검색"><img src="images/magnifying_glass_icon.svg" alt=""></button></div></form></div><table class="brand-news-table" aria-label="도미노뉴스 게시물"><thead><tr><th scope="col">번호</th><th scope="col">제목</th><th scope="col">등록일</th><th scope="col">조회</th></tr></thead><tbody><tr><td>492</td><td>개인정보 처리방침 개정 안내 (2026년 12월 1일 적용)</td><td>2026-11-23</td><td>69</td></tr><tr><td>491</td><td>개인정보 처리방침 개정 안내 (2026년 11월 2일 적용)</td><td>2026-10-26</td><td>243</td></tr><tr><td>490</td><td>홈페이지 보안 취약점 조치 완료 안내 (재공지)</td><td>2026-10-13</td><td>89</td></tr><tr><td>489</td><td>피자 가격 인상 안내</td><td>2026-10-08</td><td>1037</td></tr><tr><td>488</td><td>안전한 서비스 이용을 위한 비밀번호 변경 및 계정 보안 안내</td><td>2026-10-06</td><td>273</td></tr><tr><td>487</td><td>26년 9월 25일 추석당일 영업 매장 안내</td><td>2026-09-21</td><td>6794</td></tr><tr><td>486</td><td>홈페이지 보안 취약점 조치 완료 안내</td><td>2026-09-21</td><td>237</td></tr><tr><td>485</td><td>개인정보 처리방침 개정 안내 (2026년 8월 10일 적용)</td><td>2026-07-29</td><td>291</td></tr><tr><td>484</td><td>음료 6종 가격인상 안내</td><td>2026-05-04</td><td>750</td></tr><tr><td>483</td><td>개인정보 처리방침 개정 안내 (2026년 4월 30일 적용)</td><td>2026-04-29</td><td>460</td></tr><tr class="brand-news-empty" hidden><td colspan="4">검색 결과가 없습니다.</td></tr></tbody></table><nav class="brand-news-pages" aria-label="게시물 페이지"><button disabled aria-label="첫 페이지">«</button><button disabled aria-label="이전 페이지">‹</button><span aria-current="page">1</span><button disabled aria-label="다음 페이지">›</button><button disabled aria-label="마지막 페이지">»</button></nav></div></section><section class="brand-content-panel" id="brand-panel-social" role="tabpanel" aria-labelledby="brand-tab-social" hidden><div class="brand-placeholder"><h2>사회공헌</h2><p>사회공헌 콘텐츠를 준비 중입니다.</p></div></section></main><footer class="site-footer footer--light" id="customer-service">
             <div class="footer-inner">
                 <div class="footer-top footer-flex-row">
                     <a class="footer-logo" href="index.html" aria-label="도미노피자 홈"><img src="images/footer-logo.png" alt="Domino's"></a>
@@ -157,4 +183,4 @@
             </div>
         </footer></div>
 <script src="js/mega-menu.js" defer></script><script src="js/mobile-header.js" defer></script>
-<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" defer></script><script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js" defer></script><script src="js/history.js?v=20261106-2" defer></script></body></html>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" defer></script><script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js" defer></script><script src="js/history.js?v=20261106-2" defer></script><script>document.addEventListener('DOMContentLoaded',()=>{const root=document.querySelector('.brand-news');if(!root)return;const form=root.querySelector('form'),input=form.querySelector('input'),rows=[...root.querySelectorAll('tbody tr:not(.brand-news-empty)')],count=root.querySelector('.brand-news-count'),empty=root.querySelector('.brand-news-empty');function search(){const q=input.value.trim().toLowerCase();let n=0;rows.forEach(row=>{row.hidden=!row.cells[1].textContent.toLowerCase().includes(q);if(!row.hidden)n++});empty.hidden=n!==0;count.textContent=q?'검색 결과 '+n+'건':'총 492건';}form.addEventListener('submit',e=>{e.preventDefault();search()});input.addEventListener('search',search);});</script></body></html>
