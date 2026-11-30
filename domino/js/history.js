@@ -18,6 +18,7 @@ document.addEventListener('DOMContentLoaded',()=>{
      });
      requestAnimationFrame(()=>{
        place();
+       if(tab.id==='brand-tab-history')document.dispatchEvent(new Event('brand-history-visible'));
        if(window.ScrollTrigger)window.ScrollTrigger.refresh();
      });
    };
@@ -35,7 +36,7 @@ document.addEventListener('DOMContentLoaded',()=>{
    });
    const requested=new URLSearchParams(location.search).get('category');
    const target=tabs.find(t=>t.textContent.trim()===requested);
-   if(target)activate(target);
+   activate(target || tabs[0]);
    place();window.addEventListener('resize',place);
    if(document.fonts)document.fonts.ready.then(place);
  }
@@ -62,7 +63,7 @@ document.addEventListener('DOMContentLoaded',()=>{
    });
  };
  function layoutSauce(){
-   if(!stage||!sauce||!sauce.naturalWidth||!sauce.naturalHeight)return;
+   if(!stage||!sauce||!sauce.naturalWidth||!sauce.naturalHeight||!stage.getClientRects().length)return;
    setTimelineScale();
    const w=stage.clientWidth;
    const layoutZoom=parseFloat(stage.style.zoom)||1;
@@ -195,6 +196,7 @@ document.addEventListener('DOMContentLoaded',()=>{
    const images=[sauce,...stage.querySelectorAll('.history-art')];
    const fontsReady=document.fonts?document.fonts.ready.catch(()=>{}):Promise.resolve();
    let layoutReady=false;
+   document.addEventListener('brand-history-visible',()=>{if(layoutReady)relayout()});
    Promise.all([fontsReady,...images.map(waitForImage)]).then(()=>{
      layoutReady=true;
      relayout();
